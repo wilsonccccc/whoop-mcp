@@ -10,6 +10,8 @@
 
 WHOOP MCP lets WHOOP members ask Claude, Codex, Cursor or any other [MCP](https://modelcontextprotocol.io/) client about their own recovery, sleep, HRV, strain and workouts, read from the official [WHOOP v2 API](https://developer.whoop.com/api/).
 
+The PyPI package for this project is [`mcp-whoop`](https://pypi.org/project/mcp-whoop/). The `whoop-mcp` package on PyPI is a different project.
+
 **Read-only and local.** It signs in through WHOOP's own OAuth page, asks for read access only, runs on your computer and stores no health data. An independent project, not affiliated with WHOOP. More in [privacy](docs/privacy.md), [security](SECURITY.md) and the [threat model](docs/threat-model.md).
 
 <!-- mcp-name: io.github.workblock100/whoop-mcp -->
