@@ -114,6 +114,8 @@ Waiting for WHOOP (5 minutes). If WHOOP shows an error page instead of asking yo
 
 Your browser opens WHOOP's consent page (if it doesn't, open the link yourself). Approve it, and the terminal says `Connected. Tokens saved to ...`. The tokens go in your config folder, readable only by you: `~/.config/whoop-mcp` on macOS and Linux, `%APPDATA%\whoop-mcp` on Windows.
 
+The browser's `Connected` page means WHOOP's reply was received; it does not by itself confirm that sign-in succeeded. Check the terminal for `Connected. Tokens saved to ...`.
+
 Check it with `uvx mcp-whoop doctor`. Once you're signed in, its last line is `WHOOP API:     OK, read-only access works`. Before you sign in, it stops early and says what's missing, which is expected:
 
 ```text
