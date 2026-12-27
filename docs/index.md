@@ -19,9 +19,11 @@ It installs from PyPI as `mcp-whoop`, with [uv](https://docs.astral.sh/uv/):
 uvx mcp-whoop
 ```
 
+The PyPI project named `whoop-mcp` is a different project; install `mcp-whoop` for this server.
+
 [Install](install.md) has the three setup steps and a guide for each client.
 
-To try it before you set anything up, [demo mode](demo.md) runs the same server and tools on built-in sample data for a fictional person. It needs no WHOOP account and no sign-in.
+You can try [demo mode](demo.md) before connecting your own WHOOP data. It uses built-in sample data for a fictional person. It needs no WHOOP account and no WHOOP sign-in.
 
 ## Privacy
 
